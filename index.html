@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tailwind CSS Imtihon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Nav -->
+  <nav class="bg-gradient-to-r from-blue-600 to-blue-700 shadow-lg">
+    <div class="container mx-auto px-6 py-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-3">Tailwind CSS Imtihon</h1>
+      <p class="text-blue-100 text-lg">Barcha mavzular bo'yicha bilimingizni sinab ko'ring!</p>
+    </div>
+  </nav>
+
+  <div class="container mx-auto px-6 py-10 max-w-5xl">
+
+    <!-- 1. FORM -->
+    <section class="mb-12">
+      <div class="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
+        <h2 class="text-3xl font-bold text-blue-600 mb-3">1. FORM</h2>
+        <p class="text-gray-500 mb-6">Foydalanuvchi ma'lumotlarini yig'ish uchun zamonaviy forma yarating.</p>
+        
+        <div class="bg-gray-50 border-2 border-dashed border-gray-300 rounded-xl p-8">
+          <form class="space-y-6">
+            <div>
+              <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email manzil</label>
+              <input 
+                type="" 
+                id="email"
+                placeholder="email@misol.uz"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition duration-200"
+              />
+            </div>
+            
+            <div class="flex items-center gap-3">
+              <input type="checkbox" id="newsletter" class="w-5 h-5 text-blue-600 rounded focus:ring-blue-500"/>
+              <label for="newsletter" class="text-gray-700 cursor-pointer">Yangiliklar xatiga obuna bo'lish</label>
+            </div>
+            
+            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-lg py-4 rounded-lg rounded-lg shadow-md hover:shadow-lg transition duration-300">
+              Yuborish
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Flex Alignment -->
+    <section class="mb-12">
+      <div class="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
+        <h2 class="text-3xl font-bold text-blue-600 mb-3">2. Flex Alignment</h2>
+        <p class="text-gray-500 mb-6">Quyidagi tugmani konteynerning markaziga joylashtiring (flex yordamida).</p>
+        
+        <div class="bg-gray-200 border-2 border-dashed border-gray-400 rounded-xl p-16 flex items-center justify-center">
+          <button class="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-lg text-white font-semibold text-lg shadow-lg transform hover:scale-105 transition duration-300">
+            Markazda
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Button Komponentlar -->
+    <section class="mb-12">
+      <div class="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
+        <h2 class="text-3xl font-bold text-blue-600 mb-3">3. Button Komponentlar</h2>
+        <p class="text-gray-500 mb-8">Turli xil button stillarini yarating.</p>
+        
+        <div class="flex flex-wrap gap-4">
+          <button class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-4 rounded-lg shadow-md hover:shadow-lg transition transform hover:-translate-y-1">
+            Primary
+          </button>
+          <button class="bg-gray-600 hover:bg-gray-700 text-white font-semibold px-8 py-4 rounded-lg shadow-md hover:shadow-lg transition transform hover:-translate-y-1">
+            Secondary
+          </button>
+          <button disabled class="bg-gray-300 text-gray-500 font-semibold px-8 py-4 rounded-lg cursor-not-allowed opacity-60">
+            Disabled
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FLEBOX Navigation -->
+    <section class="mb-12">
+      <div class="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
+        <h2 class="text-3xl font-bold text-blue-600 mb-3">4. FLEBOX</h2>
+        <p class="text-gray-500 mb-6">Flex yordamida markazlangan navigatsiya yarating.</p>
+        
+        <div class="bg-gray-50 border-2 border-dashed border-gray-300 rounded-xl p-8">
+          <ul class="flex justify-center gap-12 text-lg font-medium">
+            <li><a href="#" class="text-blue-600 hover:text-yellow-500 duration-500 transition">Home</a></li>
+            <li><a href="#" class="text-blue-600 hover:text-yellow-500 duration-500 transition">About</a></li>
+            <li><a href="#" class="text-blue-600 hover:text-yellow-500 duration-500 transition">Services</a></li>
+            <li><a href="#" class="text-blue-600 hover:text-yellow-500 duration-500 transition">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Tailwind Grid -->
+    <section class="mb-12">
+      <div class="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
+        <h2 class="text-3xl font-bold text-blue-600 mb-3">5. Tailwind Grid</h2>
+        <p class="text-gray-500 mb-8">Responsive grid tizimi yordamida kartochkalar yarating.</p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-gradient-to-br from-green-400 to-green-600 text-white p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition duration-300">
+            <h3 class="text-2xl font-bold mb-3">Grid Element - 1</h3>
+            <p>Responsive dizayn uchun ideal</p>
+          </div>
+          <div class="bg-gradient-to-br from-green-400 to-green-600 text-white p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition duration-300">
+            <h3 class="text-2xl font-bold mb-3">Grid Element - 2</h3>
+            <p>Mobil, planshet va kompyuterda mukammal</p>
+          </div>
+          <div class="bg-gradient-to-br from-green-400 to-green-600 text-white p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition duration-300">
+            <h3 class="text-2xl font-bold mb-3">Grid Element - 3</h3>
+            <p>Tailwind Grid — eng oson yo'l</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yakunlash tugmasi -->
+    <section class="text-center py-12">
+      <button class="bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white font-bold text-xl px-10 py-6 rounded-full shadow-2xl hover:shadow-3xl transform hover:scale-110 transition duration-500 flex items-center gap-4 mx-auto">
+        <i class="fa-brands fa-telegram text-3xl"></i>
+        Imtihonni Yakunlash
+      </button>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8 mt-20">
+    <div class="container mx-auto px-6 text-center">
+      <p class="text-lg">&copy; 2025 Tailwind CSS Imtihon. Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
